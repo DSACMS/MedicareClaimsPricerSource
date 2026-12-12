@@ -39,16 +39,16 @@ Each pricer directory contains an API folder holding the Java source code, an Ap
 
 | Directory | Pricer | API | Application | Binary |
 |---|---|---|---|---|
-| [`esrd-pricer/`](esrd-pricer/README.md) | End-Stage Renal Disease Pricer | [`esrd-pricer-api/`](esrd-pricer/esrd-pricer-api) | [`esrd-pricer-application/`](esrd-pricer/esrd-pricer-application) | [`esrd-pricer-binary/`](esrd-pricer/esrd-pricer-binary) |
-| [`fqhc-pricer/`](fqhc-pricer/README.md) | Federally Qualified Health Center Pricer | [`fqhc-pricer-api/`](fqhc-pricer/fqhc-pricer-api) | [`fqhc-pricer-application/`](fqhc-pricer/fqhc-pricer-application) | [`fqhc-pricer-binary/`](fqhc-pricer/fqhc-pricer-binary) |
-| [`hha-pricer/`](hha-pricer/README.md) | Home Health Agency Pricer | [`hha-pricer-api/`](hha-pricer/hha-pricer-api) | [`hha-pricer-application/`](hha-pricer/hha-pricer-application) | [`hha-pricer-binary/`](hha-pricer/hha-pricer-binary) |
-| [`hospice-pricer/`](hospice-pricer/README.md) | Hospice Pricer | [`hospice-pricer-api/`](hospice-pricer/hospice-pricer-api) | [`hospice-pricer-application/`](hospice-pricer/hospice-pricer-application) | [`hospice-pricer-binary/`](hospice-pricer/hospice-pricer-binary) |
-| [`ipf-pricer/`](ipf-pricer/README.md) | Inpatient Psychiatric Facility Pricer | [`ipf-pricer-api/`](ipf-pricer/ipf-pricer-api) | [`ipf-pricer-application/`](ipf-pricer/ipf-pricer-application) | [`ipf-pricer-binary/`](ipf-pricer/ipf-pricer-binary) |
-| [`ipps-pricer/`](ipps-pricer/README.md) | Inpatient Prospective Payment System Pricer | [`ipps-pricer-api/`](ipps-pricer/ipps-pricer-api) | [`ipps-pricer-application/`](ipps-pricer/ipps-pricer-application) | [`ipps-pricer-binary/`](ipps-pricer/ipps-pricer-binary) |
-| [`irf-pricer/`](irf-pricer/README.md) | Inpatient Rehabilitation Facility Pricer | [`irf-pricer-api/`](irf-pricer/irf-pricer-api) | [`irf-pricer-application/`](irf-pricer/irf-pricer-application) | [`irf-pricer-binary/`](irf-pricer/irf-pricer-binary) |
-| [`ltch-pricer/`](ltch-pricer/README.md) | Long-Term Care Hospital Pricer | [`ltch-pricer-api/`](ltch-pricer/ltch-pricer-api) | [`ltch-pricer-application/`](ltch-pricer/ltch-pricer-application) | [`ltch-pricer-binary/`](ltch-pricer/ltch-pricer-binary) |
-| [`opps-pricer/`](opps-pricer/README.md) | Outpatient Prospective Payment System Pricer | [`opps-pricer-api/`](opps-pricer/opps-pricer-api) | [`opps-pricer-application/`](opps-pricer/opps-pricer-application) | [`opps-pricer-binary/`](opps-pricer/opps-pricer-binary) |
-| [`snf-pricer/`](snf-pricer/README.md) | Skilled Nursing Facility Pricer | [`snf-pricer-api/`](snf-pricer/snf-pricer-api) | [`snf-pricer-application/`](snf-pricer/snf-pricer-application) | [`snf-pricer-binary/`](snf-pricer/snf-pricer-binary) |
+| [`esrd-pricer/`](esrd-pricer) | End-Stage Renal Disease Pricer | [`esrd-pricer-api/`](esrd-pricer/esrd-pricer-api) | [`esrd-pricer-application/`](esrd-pricer/esrd-pricer-application) | [`esrd-pricer-binary/`](esrd-pricer/esrd-pricer-binary) |
+| [`fqhc-pricer/`](fqhc-pricer) | Federally Qualified Health Center Pricer | [`fqhc-pricer-api/`](fqhc-pricer/fqhc-pricer-api) | [`fqhc-pricer-application/`](fqhc-pricer/fqhc-pricer-application) | [`fqhc-pricer-binary/`](fqhc-pricer/fqhc-pricer-binary) |
+| [`hha-pricer/`](hha-pricer) | Home Health Agency Pricer | [`hha-pricer-api/`](hha-pricer/hha-pricer-api) | [`hha-pricer-application/`](hha-pricer/hha-pricer-application) | [`hha-pricer-binary/`](hha-pricer/hha-pricer-binary) |
+| [`hospice-pricer/`](hospice-pricer) | Hospice Pricer | [`hospice-pricer-api/`](hospice-pricer/hospice-pricer-api) | [`hospice-pricer-application/`](hospice-pricer/hospice-pricer-application) | [`hospice-pricer-binary/`](hospice-pricer/hospice-pricer-binary) |
+| [`ipf-pricer/`](ipf-pricer) | Inpatient Psychiatric Facility Pricer | [`ipf-pricer-api/`](ipf-pricer/ipf-pricer-api) | [`ipf-pricer-application/`](ipf-pricer/ipf-pricer-application) | [`ipf-pricer-binary/`](ipf-pricer/ipf-pricer-binary) |
+| [`ipps-pricer/`](ipps-pricer) | Inpatient Prospective Payment System Pricer | [`ipps-pricer-api/`](ipps-pricer/ipps-pricer-api) | [`ipps-pricer-application/`](ipps-pricer/ipps-pricer-application) | [`ipps-pricer-binary/`](ipps-pricer/ipps-pricer-binary) |
+| [`irf-pricer/`](irf-pricer) | Inpatient Rehabilitation Facility Pricer | [`irf-pricer-api/`](irf-pricer/irf-pricer-api) | [`irf-pricer-application/`](irf-pricer/irf-pricer-application) | [`irf-pricer-binary/`](irf-pricer/irf-pricer-binary) |
+| [`ltch-pricer/`](ltch-pricer) | Long-Term Care Hospital Pricer | [`ltch-pricer-api/`](ltch-pricer/ltch-pricer-api) | [`ltch-pricer-application/`](ltch-pricer/ltch-pricer-application) | [`ltch-pricer-binary/`](ltch-pricer/ltch-pricer-binary) |
+| [`opps-pricer/`](opps-pricer) | Outpatient Prospective Payment System Pricer | [`opps-pricer-api/`](opps-pricer/opps-pricer-api) | [`opps-pricer-application/`](opps-pricer/opps-pricer-application) | [`opps-pricer-binary/`](opps-pricer/opps-pricer-binary) |
+| [`snf-pricer/`](snf-pricer) | Skilled Nursing Facility Pricer | [`snf-pricer-api/`](snf-pricer/snf-pricer-api) | [`snf-pricer-application/`](snf-pricer/snf-pricer-application) | [`snf-pricer-binary/`](snf-pricer/snf-pricer-binary) |
 
 
 # Development and Software Delivery Lifecycle
